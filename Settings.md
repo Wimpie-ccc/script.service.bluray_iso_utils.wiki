@@ -29,3 +29,7 @@ Some bluray discs have a recap of the previous episode(s) before the new epsisod
 ### Enable debug logging
 Turn this on when you have a problem and want to send a debug log to the author of this addon.  
 
+# Language Tab:
+![](https://github.com/Wimpie-ccc/helperfiles/blob/master/pics/wiki/Set_lang_tab_1.png?raw=true)
+![](https://github.com/Wimpie-ccc/helperfiles/blob/master/pics/wiki/Set_lang_tab_2.png?raw=true)
+
