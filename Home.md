@@ -1,6 +1,6 @@
 Welcome to the script.service.bluray_iso_utils wiki!
 
-1: [Purpose](https://github.com/Wimpie-ccc/script.service.bluray_iso_utils/wiki/Purpose)
+1: [Purpose](https://github.com/Wimpie-ccc/script.service.bluray_iso_utils/wiki/Purpose)  
 2: Installing  
 3: Settings  
 4: Usage  
