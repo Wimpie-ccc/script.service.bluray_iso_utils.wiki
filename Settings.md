@@ -9,11 +9,11 @@ Select Configure
 
 General Tab:
 ![](https://github.com/Wimpie-ccc/helperfiles/blob/master/pics/wiki/Set_general_tab.png?raw=true)  
-# Enable bluray iso utils service
+## Enable bluray iso utils service
 Enable to use the addon  
 
-## Movies  
-# Use other cut if available  
+# Movies  
+## Use other cut if available  
 Some bluray discs have a theatrical cut and another cut (eg Director's cut). This settings specifies what to do in this case:  
 - In this directory: use the .mpls file for the "Director's cut", and place it in this directory
 - In own directory: use the .mpls file for the theatrical cut in this directory, and create a new directory for the "special" cut. You will get both theatrical and "Director's cut" in Kodi.
