@@ -48,11 +48,20 @@ The user can select what subttiles will be shown for each of the 3 languages (if
 Some examples:
 
 The user speaks flemish (a variation of dutch), and has children.
-- Primary language would be "Flemish", "prefer subbed", when subbed no subtitles, when original show subtitles.
-- Secondary language would be "Dutch", "prefer subbed", when subbed no subtitles, when original show subtitles.  
+- Primary language would be "Flemish", "prefer dubbed", when dubbed no subtitles, when original show subtitles.
+- Secondary language would be "Dutch", "prefer dubbed", when dubbed no subtitles, when original show subtitles.  
 - Other language would be "Any", "original", and show subtitles (dubbed settings are not important here).
 
-If the user wants to see a kids movie, with a dutch subbed audio track, then addon would select the dubbed dutch track and show no subtitles.  
+If the user wants to see a kids movie, with a dutch dubbed audio track, then addon would select the dubbed dutch track and show no subtitles.  
 If the user wants to see a movie, with no dubbed audio track, then addon would select the original audio track and dutch subtitles.  
-If the user wants to see a kids movie, with a dutch and flemish subbed audio track, then the addon would select the flemish dubbed track and show no subtitles.  
-If the user buys a disc in germany of a US movie (only german and english audio and subtitles), then the addon would select english audio and english subttiles. But external dutch subtitles would be shown if an .srt file is located with the movie.  
+If the user wants to see a kids movie, with a dutch and flemish dubbed audio track, then the addon would select the flemish dubbed track and show no subtitles.  
+If the user buys a disc in germany of a US movie (only german and english audio and subtitles), then the addon would select english audio and english subtitles. But external dutch subtitles would be shown if an .srt file is located with the movie.  
+
+The user speaks english.
+- Primary language would be "English", "prefer dubbed", when dubbed show no subtitles, when original show "foreign spoken languages" subtitles.
+- Secondary language would be "Any", "original", when original show subtitles.  
+- Other language would be "None"
+
+If the user wants to see a US blockbuster, audio would be english, and no subs (unless there are foreign spoken languages in the movie).  
+If the user wants to see a Korean movie, audio would be english and no subs.
+If the user wants to   
