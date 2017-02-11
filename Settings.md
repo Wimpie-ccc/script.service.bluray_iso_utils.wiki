@@ -19,6 +19,13 @@ Some bluray discs have a theatrical cut and another cut (eg Director's cut). Thi
 - In own directory: use the .mpls file for the theatrical cut in this directory, and create a new directory for the "special" cut. You will get both theatrical and "Director's cut" in Kodi.  
 
 ## TV-Shows  
-### Use extended cut if available  
-Sometimes a tv show has an extended version of the aired episode on disc. This setting will determin 
+### Use extended cut if available (this feature is planned, and not yet available)  
+Sometimes a tv show has an extended version of the aired episode on disc. This setting will determine what setting will be used in the normal season view. The other version will be available as extra.  
+
+### Play "Previously on ..."   
+Some bluray discs have a recap of the previous episode(s) before the new epsisode starts. You can turn these on / off with this setting.  
+
+## Debug  
+### Enable debug logging
+Turn this on when you have a problem and want to send a debug log to the author of this addon.  
 
