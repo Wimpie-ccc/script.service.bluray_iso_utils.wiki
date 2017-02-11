@@ -1,13 +1,13 @@
 To get the most out of this addon , set the settings to your preference.
 
-Go to Addon / Services / Bluray iso utils
+### Go to Addon / Services / Bluray iso utils
 ![Go to addon / Services](https://github.com/Wimpie-ccc/helperfiles/blob/master/pics/wiki/All_Services.png?raw=true)  
 
-Select Configure  
+### Select Configure  
 ![](https://github.com/Wimpie-ccc/helperfiles/blob/master/pics/wiki/Configure.png?raw=true)
 
 
-General Tab:
+### General Tab:
 ![](https://github.com/Wimpie-ccc/helperfiles/blob/master/pics/wiki/Set_general_tab.png?raw=true)  
 ## Enable bluray iso utils service
 Enable to use the addon  
