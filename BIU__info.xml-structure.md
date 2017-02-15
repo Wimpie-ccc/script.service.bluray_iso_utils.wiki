@@ -131,6 +131,13 @@ Means that the original audio stream (production language) is english (stream 0)
       <dubbed lang="dut">8</dubbed>
     </audiochannel>
 
-Means that an orignal english audio track is available (norm tag, stream 0), a descriptive narration english track (stream 1) is also availabe.  
+Means that an original english audio track is available (norm tag, stream 0), a descriptive narration english track (stream 1) is also availabe.  
 And there is a dubbed dutch track on disc (stream 8) (disclanguage is dutch).  
+
+Just let the dubbed tag away if no dubbed audio stream is available.
+
+Original language is always production language.   
+Caution: Some discs (eg: [Gojira vs Desutoroia](http://www.bluray-disc.de/blu-ray-filme/godzilla-vs-destoroyah-blu-ray-disc) ) don't include the original audio stream (in this case: japanese). For a german user, original language would be then english, and dubbed language would be the german track.
+
+
 
