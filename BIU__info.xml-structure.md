@@ -136,7 +136,9 @@ And there is a dubbed dutch track on disc (stream 8) (disclanguage is dutch).
 
 Just let the dubbed tag away if no dubbed audio stream is available.
 
-Commentary tracks with the director/actors/... are not visible here, they belong in the extras section.
+Commentary tracks with the director/actors/... are not visible here, they belong in the extras section.  
+
+Always take the highest quality track (atmos over ac3, etc...) if there are 2 the same audio tracks.
 
 Original language is always production language.   
 Caution: Some discs (eg: [Gojira vs Desutoroia](http://www.bluray-disc.de/blu-ray-filme/godzilla-vs-destoroyah-blu-ray-disc) ) don't include the original audio stream (in this case: japanese). For a german user, original language would be then english, and dubbed language would be the german track.
