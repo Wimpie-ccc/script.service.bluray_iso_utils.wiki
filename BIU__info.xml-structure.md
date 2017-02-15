@@ -1,0 +1,115 @@
+The BIU__info.xml file is located at ".BIUfiles/" and is used to construct the BIUinfo.xml file.
+
+It contains all known info about the bluray disc.
+
+## Header 
+
+    <?xml version="1.0" encoding="utf-8"?>
+    <discdetails>
+      <ID>
+        <key1>sha-1 hash from unit_key_SO.inf</key1>
+        <key2>sha-1 hash from id.bdmv</key2>
+      </ID>
+      <isofile>.BIUfiles/disc_file_name.iso</isofile>
+      <disclanguage lang="eng">
+        video blocks (see later)
+      </disclanguage>
+      <disclanguage lang="ger">
+        video blocks (see later)
+      </disclanguage>
+      <disclanguage lang="ita">
+        video blocks (see later)
+      </disclanguage>
+      <disclanguage lang="spa">
+        video blocks (see later)
+      </disclanguage>
+    </discdetails>
+
+### 'discdetails'
+This is the root element.  This tag must be present.
+
+### 'ID'
+Contains the 2 hash keys that the addon uses to identify the disc. These tags can be empty.
+'key1' is a sha-1 hash of the "Unit_Key_SO.inf" file.  
+'key2' is a sha-1 hash of the "id.bdmv" file.
+
+### 'isofile'
+Contains the iso filename.  Includes always the ".BIUfiles/" directory. This tag must be present. 
+
+### 'disclanguage'
+Has an attribute "lang" that contains the ISO 639-3 code (with some exceptions) for this disc language. This attribute would be 'ger' for a german user, 'fra for a french speaking user, 'ita' for an italian, 'eng' for an english speaking user, ...  
+Inside this language block, all video's with their correct audio and subtitle streams are defined.  
+There can be 1, up to 20+ of these language blocks, for each language (or country) a seperate block.  
+
+## Video blocks
+Here we specify for each video that is on the bluray all relevant data. Three types of video blocks are available:
+- Movie video block
+- Episode video block
+- common video block (extras on the disc)
+
+## Movie video block
+
+
+    <disclanguage lang="fra">
+      <video video_type="movie">
+        <playlist>00001</playlist>
+        <audiochannel>
+          <original lang="eng">0</original>
+          <dubbed lang="fra">1</dubbed>
+         </audiochannel>
+        <subtitlechannel>
+          <original lang="fra">1</original>
+          <dubbed lang="fra">1</dubbed>
+        </subtitlechannel>
+      </video>
+      <video video_type="movie" cut="Director's cut">
+        <playlist>00002</playlist>
+        <audiochannel>
+          <original lang="eng">0</original>
+          <dubbed lang="fra">1</dubbed>
+         </audiochannel>
+        <subtitlechannel>
+          <original lang="fra">1</original>
+          <dubbed lang="fra">1</dubbed>
+        </subtitlechannel>
+      </video>
+      <video>
+        Several common video blocks (extras on the disc, see later)    
+      </video>
+      <video>
+        Several common video blocks (extras on the disc, see later)    
+      </video>
+      <video>
+        Several common video blocks (extras on the disc, see later)    
+      </video>
+      <video>
+        Several common video blocks (extras on the disc, see later)    
+      </video>
+    </disclanguage>
+
+
+Disclanguage is "fra" in this example.
+
+### 'Video'
+If the "video_type" attribute is "movie", then we have a movie video block.
+We can have 2 types of movie video blocks:
+- 'video_typ="movie"' --> This is the theatrical version
+- 'video_typ="movie" cut="free text"' --> This is a special cut  
+The special cut can be any free text. However, I would strongly advice to use following cuts:
+- Director's cut
+- Extended version
+- Special edition
+- Uncut
+- Remastered
+- Final cut
+- Black & Chrome edition
+- ...
+
+### 'playlist'
+Contains the correct .mpls file, must be 5 chars.
+
+### 'audiochannel'
+Numbering is from 0 to count-1.
+Can be the following:
+    <audiochannel lang="eng">2</audiochannel>
+Means english language audio stream number 2 (= third one from the top).  
