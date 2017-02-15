@@ -174,18 +174,18 @@ This disc has no dubbed audio, but these three tags could also be used when ther
 Commentary tracks with the director/actors/... are not visible here, they belong in the extras section.
 
 ### 'starttime'
-Probably seldom used for movies, just leave it out and the movie will start at the beginning.
+Probably seldom used for movies. Just leave it out and the movie will start at the beginning.
 
     <starttime>00:00:05</starttime>
 
 This movie starts with a 5 seconds time offset. Format: hh:mm:ss.
 
 ### 'stoptime'
-Probably never used for movies. Just leave it out and the movie will play untill the end of the stream.
+Probably never used for movies. Just leave it out and the movie will play until the end of the stream.
 
     <stoptime>01:54:20</stoptime
 
-This movie stops a timecode 1 hour, 54 minutes and 20 seconds. Format: hh:mm:ss.
+This movie stops at timecode 1 hour, 54 minutes and 20 seconds. Format: hh:mm:ss.
 
 
 
