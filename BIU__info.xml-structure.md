@@ -189,5 +189,8 @@ Probably never used for movies. Just leave it out and the movie will play until 
 This movie stops at timecode 1 hour, 54 minutes and 20 seconds. Format: hh:mm:ss.
 
 
-
+##'Video'
+If the "video_type" attribute is "episode", then we have a episodevideo block. We can have 2 types of episode video blocks:
+- video_type="episode"  --> This is the normal, aired, version of the tv episode.
+- video_type="episode" cut="extended"  --> This is the extended verion of this tv episode. 
 
