@@ -136,6 +136,8 @@ And there is a dubbed dutch track on disc (stream 8) (disclanguage is dutch).
 
 Just let the dubbed tag away if no dubbed audio stream is available.
 
+Commentary tracks with the director/actors/... are not visible here, they belong in the extras section.
+
 Original language is always production language.   
 Caution: Some discs (eg: [Gojira vs Desutoroia](http://www.bluray-disc.de/blu-ray-filme/godzilla-vs-destoroyah-blu-ray-disc) ) don't include the original audio stream (in this case: japanese). For a german user, original language would be then english, and dubbed language would be the german track.
 
@@ -145,5 +147,27 @@ Can be the following:
 
     <subtitlechannel lang="swe">2</subtitlechannel>
 
-Only an original audio track is available. The correct swedish subbtile stream for this original audio track is stream 2. no swedish dubbed audio version is on this disc.
+Only an original audio track is available. The correct swedish subbtile stream for this original audio track is stream 2. no swedish dubbed audio version is on this disc (disclanguage is swedish).
+
+    <subtitlechannel>
+      <original lang="fra">7</original>
+      <dubbed lang="fra">7</dubbed>
+    </subtitlechannel>
+
+This disc contains a non-french movie with a french subtitle stream (stream 7).  
+There is also a dubbed french audio track available. We can use the same subtitle stream with this dubbed audio stream (if needed) (disclanguage is french).
+
+    <subtitlechannel>
+      <original>
+        <norm lang="eng">0</norm>
+        <hear_imp lang="eng">2</hear_imp>
+        <for_lang lang="eng">1</for_lang>
+      </original>
+    </subtitlechannel>
+
+This movie (original audio in english) has 3 english tracks. The 'normal' subtitles (norm tag), subtitles for the hearing impaired (hear_imp tag), and subtitles for spoken foreign languages (for_lang tag) (disclanguage is english). This disc has no dubbed audio, but these three tags could also be used when there is a dubbed audio track (children of the dubbed tag).  
+Commentary tracks with the director are not visible here, they belong in the extras section.
+
+
+
 
