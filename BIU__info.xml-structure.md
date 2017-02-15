@@ -88,7 +88,7 @@ Here we specify for each video that is on the bluray all relevant data. Three ty
     </disclanguage>
 
 
-Disclanguage is "fra" in this example.
+Disclanguage is "fra" (french) in this example.
 
 ### 'Video'
 If the "video_type" attribute is "movie", then we have a movie video block.
@@ -172,6 +172,20 @@ This movie (original audio in english) has 3 english tracks. The 'normal' subtit
 This disc has no dubbed audio, but these three tags could also be used when there is a dubbed audio track (children of the dubbed tag).  
 
 Commentary tracks with the director/actors/... are not visible here, they belong in the extras section.
+
+### 'starttime'
+Probably seldom used for movies, just leave it out and the movie will start at the beginning.
+
+    <starttime>00:00:05</starttime>
+
+This movie starts with a 5 seconds time offset. Format: hh:mm:ss.
+
+### 'stoptime'
+Probably never used for movies. Just leave it out and the movie will play untill the end of the stream.
+
+    <stoptime>01:54:20</stoptime
+
+This movie stops a timecode 1 hour, 54 minutes and 20 seconds. Format: hh:mm:ss.
 
 
 
