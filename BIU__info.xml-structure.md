@@ -167,8 +167,11 @@ There is also a dubbed french audio track available. We can use the same subtitl
       </original>
     </subtitlechannel>
 
-This movie (original audio in english) has 3 english tracks. The 'normal' subtitles (norm tag), subtitles for the hearing impaired (hear_imp tag), and subtitles for spoken foreign languages (for_lang tag) (disclanguage is english). This disc has no dubbed audio, but these three tags could also be used when there is a dubbed audio track (children of the dubbed tag).  
-Commentary tracks with the director are not visible here, they belong in the extras section.
+This movie (original audio in english) has 3 english tracks. The 'normal' subtitles (norm tag), subtitles for the hearing impaired (hear_imp tag), and subtitles for spoken foreign languages (for_lang tag) (disclanguage is english).  
+
+This disc has no dubbed audio, but these three tags could also be used when there is a dubbed audio track (children of the dubbed tag).  
+
+Commentary tracks with the director/actors/... are not visible here, they belong in the extras section.
 
 
 
