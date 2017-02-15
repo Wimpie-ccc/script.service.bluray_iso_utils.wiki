@@ -111,5 +111,26 @@ Contains the correct .mpls file, must be 5 chars.
 ### 'audiochannel'
 Numbering is from 0 to count-1.
 Can be the following:
+
     <audiochannel lang="eng">2</audiochannel>
-Means english language audio stream number 2 (= third one from the top).  
+
+Means that an english language audio stream (number 2) (= third one from the top) is available. There is no dubbed track on the disc for this disclanguage.  
+
+    <audiochannel>
+      <original lang="eng">0</original>
+      <dubbed lang="fra">1</dubbed>
+    </audiochannel>
+
+Means that the original audio stream (production language) is english (stream 0), a dubbed french version is available as stream 1 (disclanguage is french).
+
+    <audiochannel>
+      <original>
+        <norm lang="eng">0</norm>
+        <desc_nar lang="eng">1</desc_nar>              
+      </original>
+      <dubbed lang="dut">8</dubbed>
+    </audiochannel>
+
+Means that an orignal english audio track is available (norm tag, stream 0), a descriptive narration english track (stream 1) is also availabe.  
+And there is a dubbed dutch track on disc (stream 8) (disclanguage is dutch).  
+
