@@ -95,6 +95,7 @@ If the "video_type" attribute is "movie", then we have a movie video block.
 We can have 2 types of movie video blocks:
 - 'video_typ="movie"' --> This is the theatrical version
 - 'video_typ="movie" cut="free text"' --> This is a special cut  
+
 The special cut can be any free text. However, I would strongly advice to use following cuts:
 - Director's cut
 - Extended version
