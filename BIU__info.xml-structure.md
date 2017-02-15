@@ -114,7 +114,7 @@ Can be the following:
 
     <audiochannel lang="eng">2</audiochannel>
 
-Means that an english language audio stream (number 2) (= third one from the top) is available. There is no dubbed track on the disc for this disclanguage.  
+Means that an original english language audio stream (number 2) (= third one from the top) is available. There is no dubbed track on the disc for this disclanguage.  
 
     <audiochannel>
       <original lang="eng">0</original>
@@ -139,5 +139,11 @@ Just let the dubbed tag away if no dubbed audio stream is available.
 Original language is always production language.   
 Caution: Some discs (eg: [Gojira vs Desutoroia](http://www.bluray-disc.de/blu-ray-filme/godzilla-vs-destoroyah-blu-ray-disc) ) don't include the original audio stream (in this case: japanese). For a german user, original language would be then english, and dubbed language would be the german track.
 
+### 'subtitlechannel'
+Numbering is from 0 to count-1.
+Can be the following:
 
+    <subtitlechannel lang="swe">2</subtitlechannel>
+
+Only an original audio track is available. The correct swedish subbtile stream for this original audio track is stream 2. no swedish dubbed audio version is on this disc.
 
