@@ -263,5 +263,21 @@ If the "video_type" attribute is "season_extras" or "show_extras" or "movie_extr
 - video_type="show_extras"  -->  This is a tv episode extras, goes in the show extras folder. 
 - video_type="movie_extras"  -->  This is a movie extras, goes in the extras folder.   
 
-All extras can have the attribute pip="true|flase". Kodi does not yet support pip, but we set this attribute if the videofile contains 2 videostreams. The smallest will be put inside the bigest videostream (height/width).  
+All extras can have the attribute pip="true|flase". Pip="false" if the pip attribute is not specified. Kodi does not yet support pip, but we set this attribute if the videofile contains 2 videostreams. The smallest will be put inside the bigest videostream (height/width).  
 All extras must have the description attribute. This text is used as filename (+.strm).
+
+### 'playlist'
+Same as in the movie video block.
+
+### 'starttime'
+Same as in the episode video block.
+
+### 'stoptime'
+Same as in the episode video block.
+
+### 'audiochannel'
+Same as in the movie video block.
+
+### 'subtitlechannel'
+Same as in the movie video block.
+
