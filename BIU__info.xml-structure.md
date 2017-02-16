@@ -235,4 +235,14 @@ This episode is part of 1 big video. It starts at 00:45:25 and has no recap intr
       <no_recap>00:45:57</no_recap>
     </starttime>
 
-This episode has a recap intro. If you want to see the recap with the episode, take the plus__recap tag, else take the no_recap tag. Format: hh:mm:ss.
+This episode has a recap intro. If you want to see the recap with the episode, take the plus__recap tag time, else take the no_recap tag time. Format: hh:mm:ss.
+
+### 'stoptime'
+Usefull is all episodes are appended to 1 big video. Format: hh:mm:ss.
+
+### 'audiochannel'
+Same as with the movie video block.
+
+### 'subtitlechannel'
+Same as with the movie video block.
+
