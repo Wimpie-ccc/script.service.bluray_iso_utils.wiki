@@ -238,11 +238,29 @@ This episode is part of 1 big video. It starts at 00:45:25 and has no recap intr
 This episode has a recap intro. If you want to see the recap with the episode, take the plus__recap tag time, else take the no_recap tag time. Format: hh:mm:ss.
 
 ### 'stoptime'
-Usefull is all episodes are appended to 1 big video. Format: hh:mm:ss.
+Usefull if all episodes are appended to 1 big video. Format: hh:mm:ss.
 
 ### 'audiochannel'
-Same as with the movie video block.
+Same as in the movie video block.
 
 ### 'subtitlechannel'
-Same as with the movie video block.
+Same as in the movie video block.
 
+## Common video block (extras)
+These video blocks contain all extras from the disc.
+
+    <video video_type="season_extras|show_extras|movie_extras" pip="true|false" description="Gag reel">
+      <playlist>00007</playlist>
+      <starttime></starttime>
+      <stoptime></stoptime>
+      <audiochannel></audiochannel>
+      <subtitlechannel></subtitlechannel>
+    </video>
+
+###'Video'
+If the "video_type" attribute is "season_extras" or "show_extras" or "movie_extras", then we have a extras video block. We can have 3 types of extras video blocks:
+- video_type="season_extras"  --> This is a tv episode extras, goes in the season extras folder.
+- video_type="show_extras"  -->  This is a tv episode extras, goes in the show extras folder. 
+- video_type="movie_extras"  -->  This is a movie extras, goes in the extras folder. 
+All extras can have the attribute pip="true|flase". Kodi does not yet support pip, but we set this attribute if the videofile contains 2 videostreams. The smallest will be put inside the bigest videostream (height/width).  
+All extras must have the description attribute. This text is used as filename (+.strm).
