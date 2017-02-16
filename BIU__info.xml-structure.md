@@ -197,16 +197,9 @@ This movie stops at timecode 1 hour, 54 minutes and 20 seconds. Format: hh:mm:ss
             </dubbed>
           </audiochannel>
           <subtitlechannel>
-            <original>
-              <norm lang="ita">8</norm>
-              <hear_imp lang="ita">9</hear_imp>
-              <for_lang lang="ita">10</for_lang>
-            </original>
-            <dubbed>
-              <norm lang="ita">8</norm>
-              <hear_imp lang="ita">9</hear_imp>
-              <for_lang lang="ita">10</for_lang>
-            </dubbed>
+            <norm lang="ita">8</norm>
+            <hear_imp lang="ita">9</hear_imp>
+            <for_lang lang="ita">10</for_lang>
           </subtitlechannel>
         </video>
         <video video_type="episode" cut="extended">
