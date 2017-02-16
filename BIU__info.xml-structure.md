@@ -29,9 +29,9 @@ It contains all known info about the bluray disc.
 This is the root element.  This tag must be present.
 
 ### 'ID'
-Contains the 2 hash keys that the addon uses to identify the disc. These tags can be empty.
+Contains the 2 hash keys that the addon uses to identify the disc. These tags can be empty.  
 'key1' is a sha-1 hash of the "Unit_Key_SO.inf" file.  
-'key2' is a sha-1 hash of the "id.bdmv" file.
+'key2' is a sha-1 hash of the "id.bdmv" file.  
 
 ### 'isofile'
 Contains the iso filename.  Includes always the ".BIUfiles/" directory. This tag must be present. 
