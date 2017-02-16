@@ -188,6 +188,43 @@ Probably never used for movies. Just leave it out and the movie will play until 
 
 This movie stops at timecode 1 hour, 54 minutes and 20 seconds. Format: hh:mm:ss.
 
+## Episode video block
+
+    <disclanguage lang="dut">
+        <video video_type="episode" cut="extended">
+          <playlist>00006</playlist>
+          <order>
+            <disc>SxxExx</disc>
+            <aired>SxxExx</aired>
+          </order>
+          <starttime>
+            <plus__recap></plus__recap>
+            <no_recap></no_recap>
+          </starttime>
+          <stoptime></stoptime>
+          <audiochannel>
+            <original>
+              <norm lang="eng"></norm>
+              <desc_nar lang="eng"></desc_nar>
+            </original>
+            <dubbed lang="dut"></dubbed>
+          </audiochannel>
+          <subtitlechannel>
+            <original>
+              <norm lang="eng"></norm>
+              <hear_imp lang="eng"></hear_imp>
+              <for_lang lang="eng"></for_lang>
+            </original>
+            <dubbed></dubbed>
+          </subtitlechannel>
+        </video>
+        <video video_type="episode" cut="extended">
+          <playlist>00006</playlist>
+          ...
+        </video>
+        ...
+    </disclanguage>
+
 
 ###'Video'
 If the "video_type" attribute is "episode", then we have a episode video block. We can have 2 types of episode video blocks:
