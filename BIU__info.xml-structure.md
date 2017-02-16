@@ -190,36 +190,40 @@ This movie stops at timecode 1 hour, 54 minutes and 20 seconds. Format: hh:mm:ss
 
 ## Episode video block
 
-    <disclanguage lang="dut">
+    <disclanguage lang="ita">
         <video video_type="episode" cut="extended">
           <playlist>00006</playlist>
           <order>
-            <disc>SxxExx</disc>
-            <aired>SxxExx</aired>
+            <disc>S02E04</disc>
+            <aired>S02E03</aired>
           </order>
           <starttime>
-            <plus__recap></plus__recap>
-            <no_recap></no_recap>
+            <plus__recap>02:15:02</plus__recap>
+            <no_recap>02:16:00</no_recap>
           </starttime>
-          <stoptime></stoptime>
+          <stoptime>03:01:23</stoptime>
           <audiochannel>
-            <original>
-              <norm lang="eng"></norm>
-              <desc_nar lang="eng"></desc_nar>
-            </original>
-            <dubbed lang="dut"></dubbed>
+            <original lang="eng">0</original>
+            <dubbed>
+              <norm lang="ita">5</norm>
+              <desc_nar lang="ita">6</desc_nar>
+            </dubbed>
           </audiochannel>
           <subtitlechannel>
             <original>
-              <norm lang="eng"></norm>
-              <hear_imp lang="eng"></hear_imp>
-              <for_lang lang="eng"></for_lang>
+              <norm lang="ita">8</norm>
+              <hear_imp lang="ita">9</hear_imp>
+              <for_lang lang="ita">10</for_lang>
             </original>
-            <dubbed></dubbed>
+            <dubbed>
+              <norm lang="ita">8</norm>
+              <hear_imp lang="ita">9</hear_imp>
+              <for_lang lang="ita">10</for_lang>
+            </dubbed>
           </subtitlechannel>
         </video>
         <video video_type="episode" cut="extended">
-          <playlist>00006</playlist>
+          <playlist>00007</playlist>
           ...
         </video>
         ...
