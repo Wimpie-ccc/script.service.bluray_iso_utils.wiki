@@ -185,8 +185,8 @@ This movie stops at timecode 1 hour, 54 minutes and 20 seconds. Format: hh:mm:ss
             <aired>S02E03</aired>
           </order>
           <starttime>
-            <plus__recap>02:15:02</plus__recap>
-            <no_recap>02:16:00</no_recap>
+            <plus__recap>02:15:12</plus__recap>
+            <no_recap>02:16:03</no_recap>
           </starttime>
           <stoptime>03:01:23</stoptime>
           <audiochannel>
@@ -202,7 +202,7 @@ This movie stops at timecode 1 hour, 54 minutes and 20 seconds. Format: hh:mm:ss
             <for_lang lang="ita">10</for_lang>
           </subtitlechannel>
         </video>
-        <video video_type="episode" cut="extended">
+        <video video_type="episode">
           <playlist>00007</playlist>
           ...
         </video>
@@ -220,3 +220,19 @@ What version will be used as episode, and what version will be an extras, is det
 Same as in a movie video block.
 
 ### 'order'
+disc order (disc tag): S01E12, format: SxxExx.  
+aired order (aired tag): S01E08,format: SxxExx.   
+
+### 'starttime'
+Starttime of the episode. Some discs have all episodes appended to 1 big video. You can get the episodes out by using this (in cooperation with stoptime). If the tag is not included (or blank), then starttime is: 00:00:00. Format: hh:mm:ss.  
+
+    <starttime>00:45:25</starttime>
+
+This episode is part of 1 big video. It starts at 00:45:25 and has no recap intro.
+
+    <starttime>
+      <plus__recap>00:45:25</plus__recap>
+      <no_recap>00:45:57</no_recap>
+    </starttime>
+
+This episode has a recap intro. If you want to see the recap with the episode, take the plus__recap tag, else take the no_recap tag. Format: hh:mm:ss.
