@@ -56,11 +56,8 @@ Here we specify for each video that is on the bluray all relevant data. Three ty
         <audiochannel>
           <original lang="eng">0</original>
           <dubbed lang="fra">1</dubbed>
-         </audiochannel>
-        <subtitlechannel>
-          <original lang="fra">1</original>
-          <dubbed lang="fra">1</dubbed>
-        </subtitlechannel>
+        </audiochannel>
+        <subtitlechannel lang="fra">1</subtitlechannel>
       </video>
       <video video_type="movie" cut="Director's cut">
         <playlist>00002</playlist>
@@ -68,10 +65,7 @@ Here we specify for each video that is on the bluray all relevant data. Three ty
           <original lang="eng">0</original>
           <dubbed lang="fra">1</dubbed>
          </audiochannel>
-        <subtitlechannel>
-          <original lang="fra">1</original>
-          <dubbed lang="fra">1</dubbed>
-        </subtitlechannel>
+        <subtitlechannel lang="fra">0</subtitlechannel>
       </video>
       <video>
         Several common video blocks (extras on the disc, see later)    
@@ -152,25 +146,18 @@ Can be the following:
 
 Only an original audio track is available. The correct swedish subbtile stream for this original audio track is stream 2. no swedish dubbed audio version is on this disc (disclanguage is swedish).
 
-    <subtitlechannel>
-      <original lang="fra">7</original>
-      <dubbed lang="fra">7</dubbed>
-    </subtitlechannel>
+    <subtitlechannel lang="fra">7</subtitlechannel>
 
 This disc contains a non-french movie with a french subtitle stream (stream 7).  
-There is also a dubbed french audio track available. We can use the same subtitle stream with this dubbed audio stream (if needed) (disclanguage is french).
+There is also a dubbed french audio track available (is not shown in this example). We can use the same subtitle stream with this dubbed audio stream (if needed) (disclanguage is french).
 
     <subtitlechannel>
-      <original>
-        <norm lang="eng">0</norm>
-        <hear_imp lang="eng">2</hear_imp>
-        <for_lang lang="eng">1</for_lang>
-      </original>
+      <norm lang="eng">0</norm>
+      <hear_imp lang="eng">2</hear_imp>
+      <for_lang lang="eng">1</for_lang>
     </subtitlechannel>
 
 This movie (original audio in english) has 3 english tracks. The 'normal' subtitles (norm tag), subtitles for the hearing impaired (hear_imp tag), and subtitles for spoken foreign languages (for_lang tag) (disclanguage is english).  
-
-This disc has no dubbed audio, but these three tags could also be used when there is a dubbed audio track (children of the dubbed tag).  
 
 Commentary tracks with the director/actors/... are not visible here, they belong in the extras section.
 
