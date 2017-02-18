@@ -64,7 +64,7 @@ Here we specify for each video that is on the bluray all relevant data. Three ty
         <audiochannel>
           <original lang="eng">0</original>
           <dubbed lang="fra">1</dubbed>
-         </audiochannel>
+        </audiochannel>
         <subtitlechannel lang="fra">0</subtitlechannel>
       </video>
       <video>
@@ -119,9 +119,9 @@ Means that an original english language audio stream (number 2) (= third one fro
 Means that the original audio stream (production language) is english (stream 0), a dubbed french version is available as stream 1 (disclanguage is french).
 
     <audiochannel>
-      <original>
-        <norm lang="eng">0</norm>
-        <desc_nar lang="eng">1</desc_nar>              
+      <original lang="eng">
+        <norm>0</norm>
+        <desc_nar>1</desc_nar>              
       </original>
       <dubbed lang="dut">8</dubbed>
     </audiochannel>
@@ -151,10 +151,10 @@ Only an original audio track is available. The correct swedish subbtile stream f
 This disc contains a non-french movie with a french subtitle stream (stream 7).  
 There is also a dubbed french audio track available (is not shown in this example). We can use the same subtitle stream with this dubbed audio stream (if needed) (disclanguage is french).
 
-    <subtitlechannel>
-      <norm lang="eng">0</norm>
-      <hear_imp lang="eng">2</hear_imp>
-      <for_lang lang="eng">1</for_lang>
+    <subtitlechannel lang="eng">
+      <norm>0</norm>
+      <hear_imp>2</hear_imp>
+      <for_lang>1</for_lang>
     </subtitlechannel>
 
 This movie (original audio in english) has 3 english tracks. The 'normal' subtitles (norm tag), subtitles for the hearing impaired (hear_imp tag), and subtitles for spoken foreign languages (for_lang tag) (disclanguage is english).  
@@ -191,15 +191,15 @@ This movie stops at timecode 1 hour, 54 minutes and 20 seconds. Format: hh:mm:ss
           <stoptime>03:01:23</stoptime>
           <audiochannel>
             <original lang="eng">0</original>
-            <dubbed>
-              <norm lang="ita">5</norm>
-              <desc_nar lang="ita">6</desc_nar>
+            <dubbed lang="ita">
+              <norm>5</norm>
+              <desc_nar>6</desc_nar>
             </dubbed>
           </audiochannel>
-          <subtitlechannel>
-            <norm lang="ita">8</norm>
-            <hear_imp lang="ita">9</hear_imp>
-            <for_lang lang="ita">10</for_lang>
+          <subtitlechannel lang="ita">
+            <norm>8</norm>
+            <hear_imp>9</hear_imp>
+            <for_lang>10</for_lang>
           </subtitlechannel>
         </video>
         <video video_type="episode">
