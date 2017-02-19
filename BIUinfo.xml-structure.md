@@ -51,7 +51,7 @@ Here we specify for each video that is on the bluray all relevant data. Three ty
 
 
     <disclanguage lang="fra">
-      <video video_type="movie">
+      <video filename ="mymovie.strm" video_type="movie">
         <playlist>00001</playlist>
         <audiochannel>
           <original lang="eng">0</original>
@@ -59,7 +59,7 @@ Here we specify for each video that is on the bluray all relevant data. Three ty
         </audiochannel>
         <subtitlechannel lang="fra">1</subtitlechannel>
       </video>
-      <video video_type="movie" cut="Director's cut">
+      <video filename ="mymovie - dir cut.strm" video_type="movie" cut="Director's cut">
         <playlist>00002</playlist>
         <audiochannel>
           <original lang="eng">0</original>
@@ -99,6 +99,9 @@ The special cut can be any free text. However, I would strongly advice to use fo
 - Final cut
 - Black & Chrome edition
 - ...
+
+The filename attribute contains the filename of the strm file (or the .BIUvideo.mp4 file).  
+
 
 ### 'playlist'
 Contains the correct .mpls file, must be 5 chars.
@@ -178,7 +181,7 @@ This movie stops at timecode 1 hour, 54 minutes and 20 seconds. Format: hh:mm:ss
 ## Episode video block
 
     <disclanguage lang="ita">
-        <video video_type="episode" cut="extended">
+        <video filename="s02e04.strm" video_type="episode" cut="extended">
           <playlist>00006</playlist>
           <order>
             <disc>S02E04</disc>
@@ -202,7 +205,7 @@ This movie stops at timecode 1 hour, 54 minutes and 20 seconds. Format: hh:mm:ss
             <for_lang>10</for_lang>
           </subtitlechannel>
         </video>
-        <video video_type="episode">
+        <video filename="s02e05.strm" video_type="episode">
           <playlist>00007</playlist>
           ...
         </video>
@@ -215,6 +218,9 @@ If the "video_type" attribute is "episode", then we have a episode video block. 
 - video_type="episode"  --> This is the normal, aired, version of the tv episode.
 - video_type="episode" cut="extended"  --> This is the extended verion of this tv episode.   
 What version will be used as episode, and what version will be an extras, is determined by the setting: 'use extended version if available'.  
+
+The filename attribute contains the filename of the strm file (or the .BIUvideo.mp4 file).  
+
 
 ### 'playlist'
 Same as in a movie video block.
@@ -249,7 +255,7 @@ Same as in the movie video block.
 ## Common video block (extras)
 These video blocks contain all extras from the disc.
 
-    <video video_type="season_extras|show_extras|movie_extras" pip="true|false" description="Gag reel">
+    <video filename="Gag reel.strm" video_type="season_extras|show_extras|movie_extras" pip="true|false" description="Gag reel">
       <playlist>00007</playlist>
       <starttime></starttime>
       <stoptime></stoptime>
@@ -266,6 +272,9 @@ If the "video_type" attribute is "season_extras" or "show_extras" or "movie_extr
 All extras can have the attribute pip="true|flase". Pip="false" if the pip attribute is not specified. Kodi does not yet support pip, but we set this attribute if the videofile contains 2 videostreams. The smallest will be put inside the bigest videostream (height/width).  
 
 All extras must have the description attribute. This text is used as filename (+.strm).
+
+The filename attribute contains the filename of the strm file (or the .BIUvideo.mp4 file).  
+
 
 ### 'playlist'
 Same as in the movie video block.
