@@ -37,7 +37,7 @@ Contains the 2 hash keys that the addon uses to identify the disc. These tags ca
 Contains the iso filename.  Includes always the ".BIUfiles/" directory. This tag must be present. 
 
 ### 'disclanguage'
-Has an attribute "lang" that contains the ISO 639-3 code (with some exceptions) for this disc language. This attribute would be 'ger' for a german user, 'fra for a french speaking user, 'ita' for an italian, 'eng' for an english speaking user, ...  
+Has an attribute "lang" that contains the [ISO 639-3 code (with some exceptions)](https://github.com/Wimpie-ccc/script.service.bluray_iso_utils/blob/Develop/resources/lib/langcodes.py) for this disc language. This attribute would be 'ger' for a german user, 'fra for a french speaking user, 'ita' for an italian, 'eng' for an english speaking user, ...  
 Inside this language block, all video's with their correct audio and subtitle streams are defined.  
 There can be 1, up to 20+ of these language blocks, for each language (or country) a seperate block.  
 
