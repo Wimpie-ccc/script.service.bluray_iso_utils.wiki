@@ -126,7 +126,7 @@ Means that the original audio stream (production language) is english (stream 0)
       <dubbed lang="dut">8</dubbed>
     </audiochannel>
 
-Means that an original english audio track is available (norm tag, stream 0), a descriptive narration english track (stream 1) is also availabe.  
+Means that an original english audio track(norm tag, stream 0) and a descriptive narration english track (desc_nar tag, stream 1)  is available .  
 And there is a dubbed dutch track on disc (stream 8) (disclanguage is dutch).  
 
 Just let the dubbed tag away if no dubbed audio stream is available.
