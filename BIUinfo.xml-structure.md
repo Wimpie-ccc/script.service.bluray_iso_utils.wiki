@@ -1,4 +1,4 @@
-The BIU__info.xml file is located at ".BIUfiles/" and is used to construct the BIUinfo.xml file.
+The BIUinfo.xml file is located at ".BIUfiles/".
 
 It contains all known info about the bluray disc.
 
