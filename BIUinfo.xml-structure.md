@@ -43,7 +43,7 @@ Contains the 2 hash keys that the addon uses to identify the disc. These tags ca
 'key2' is a sha-1 hash of the "id.bdmv" file.  
 
 ### 'isofile'
-Contains the iso filename.  Includes always the ".BIUfiles/" directory. This tag must be present. 
+Contains the iso filename.  Includes always the "BIUfiles/" directory. This tag must be present. 
 
 ### 'disclanguage'
 Has an attribute "lang" that contains the [ISO 639-3 code (with some exceptions)](https://github.com/Wimpie-ccc/script.service.bluray_iso_utils/blob/Develop/resources/lib/langcodes.py) for this disc language. This attribute would be 'ger' for a german user, 'fra for a french speaking user, 'ita' for an italian, 'eng' for an english speaking user, ...  
