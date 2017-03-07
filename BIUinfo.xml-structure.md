@@ -5,28 +5,37 @@ It contains all known info about the bluray disc.
 ## Header 
 
     <?xml version="1.0" encoding="utf-8"?>
-    <discdetails>
-      <ID>
-        <key1>sha-1 hash from unit_key_SO.inf</key1>
-        <key2>sha-1 hash from id.bdmv</key2>
-      </ID>
-      <isofile>BIUfiles/disc_file_name.iso</isofile>
-      <disclanguage lang="eng">
-        video blocks (see later)
-      </disclanguage>
-      <disclanguage lang="ger">
-        video blocks (see later)
-      </disclanguage>
-      <disclanguage lang="ita">
-        video blocks (see later)
-      </disclanguage>
-      <disclanguage lang="spa">
-        video blocks (see later)
-      </disclanguage>
-    </discdetails>
+    <directorydetails>
+      <discdetails>
+        <ID>
+          <key1>sha-1 hash from unit_key_SO.inf</key1>
+          <key2>sha-1 hash from id.bdmv</key2>
+        </ID>
+        <isofile>BIUfiles/disc_file_name.iso</isofile>
+        <disclanguage lang="eng">
+          video blocks (see later)
+        </disclanguage>
+        <disclanguage lang="ger">
+          video blocks (see later)
+        </disclanguage>
+        <disclanguage lang="ita">
+          video blocks (see later)
+        </disclanguage>
+        <disclanguage lang="spa">
+          video blocks (see later)
+        </disclanguage>
+      </discdetails>
+      <discdetails>
+        info about other disc
+      </discdetails>
+    </directorydetails>
+
+
+### 'directorydetails'
+This is the root element.  This tag must be present.
 
 ### 'discdetails'
-This is the root element.  This tag must be present.
+This is the root element of a disc.  This tag must be present.
 
 ### 'ID'
 Contains the 2 hash keys that the addon uses to identify the disc. These tags can be empty.  
