@@ -1,4 +1,4 @@
-The BIUinfo.xml file is located at ".BIUfiles/".
+The BIUinfo.xml file is located at "BIUfiles/".
 
 It contains all known info about the bluray disc.
 
@@ -10,7 +10,7 @@ It contains all known info about the bluray disc.
         <key1>sha-1 hash from unit_key_SO.inf</key1>
         <key2>sha-1 hash from id.bdmv</key2>
       </ID>
-      <isofile>.BIUfiles/disc_file_name.iso</isofile>
+      <isofile>BIUfiles/disc_file_name.iso</isofile>
       <disclanguage lang="eng">
         video blocks (see later)
       </disclanguage>
@@ -255,7 +255,7 @@ Same as in the movie video block.
 ## Common video block (extras)
 These video blocks contain all extras from the disc.
 
-    <video filename="Gag reel.strm" video_type="season_extras|show_extras|movie_extras" pip="true|false" description="Gag reel">
+    <video filename="Gag reel.strm" video_type="season_extras|show_extras|movie_extras|trailer" pip="true|false" description="Gag reel">
       <playlist>00007</playlist>
       <starttime></starttime>
       <stoptime></stoptime>
@@ -268,6 +268,7 @@ If the "video_type" attribute is "season_extras" or "show_extras" or "movie_extr
 - video_type="season_extras"  --> This is a tv episode extras, goes in the season extras folder.
 - video_type="show_extras"  -->  This is a tv episode extras, goes in the show extras folder. 
 - video_type="movie_extras"  -->  This is a movie extras, goes in the extras folder.   
+- video_type = "trailer" --> A trailer, goes beside the movie
 
 All extras can have the attribute pip="true|flase". Pip="false" if the pip attribute is not specified. Kodi does not yet support pip, but we set this attribute if the videofile contains 2 videostreams. The smallest will be put inside the biggest videostream (height/width).  
 
