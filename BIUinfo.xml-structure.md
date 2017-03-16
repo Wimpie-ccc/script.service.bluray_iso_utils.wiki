@@ -60,7 +60,7 @@ Here we specify for each video that is on the bluray all relevant data. Three ty
 
 
     <disclanguage lang="fra">
-      <video filename ="mymovie.strm" video_type="movie">
+      <video filename ="mymovie.strm" video_type="movie" dim="3D">
         <playlist>00001</playlist>
         <audiochannel>
           <original lang="eng">0</original>
@@ -111,6 +111,7 @@ The special cut can be any free text. However, I would strongly advice to use fo
 
 The filename attribute contains the filename of the strm file (or the .BIUvideo.mp4 file).  
 
+The dim attribut can be "3D" (for 3D movies) or "2D" (for 'normal'/2D movies). The addon assumes a 2D movie if no dim attribute is found.
 
 ### 'playlist'
 Contains the correct .mpls file, must be 5 chars.
