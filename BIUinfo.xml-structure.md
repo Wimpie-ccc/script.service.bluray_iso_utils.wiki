@@ -53,7 +53,7 @@ There can be 1, up to 20+ of these language blocks, for each language (or countr
 ## Video blocks
 Here we specify for each video that is on the bluray all relevant data. Three types of video blocks are available:
 - Movie video block
-- Episode video block
+- Episode video block (for tv-shows)
 - common video block (extras on the disc)
 
 ## Movie video block
