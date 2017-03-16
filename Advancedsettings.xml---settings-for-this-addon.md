@@ -2,14 +2,9 @@ I recommend these settings:
 
 
       <advancedsettings>
-        <cache>
-          <buffermode>1</buffermode>
-          <memorysize>139460608</memorysize>
-          <readfactor>30</readfactor>
-        </cache>
         <video>
           <trailermatching>
-            <!-- This regexp will match moviename_Trailer.avi -->
+            <!-- This regexp will match movie-trailer.ext -->
             <regexp>(.*?)(-trailer)(\.[^.]+)$</regexp>
           </trailermatching>
           <excludefromscan>
