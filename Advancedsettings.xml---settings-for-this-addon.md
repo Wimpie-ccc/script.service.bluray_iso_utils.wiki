@@ -1,6 +1,6 @@
 I recommend these settings:
 
-`
+
       <advancedsettings>
         <cache>
           <buffermode>1</buffermode>
@@ -25,4 +25,4 @@ I recommend these settings:
           </excludetvshowsfromscan>
         </video>
       </advancedsettings>
-`    
+
