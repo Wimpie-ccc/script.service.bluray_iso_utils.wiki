@@ -274,11 +274,12 @@ These video blocks contain all extras from the disc.
     </video>
 
 ###'Video'
-If the "video_type" attribute is "season_extras" or "show_extras" or "movie_extras", then we have a extras video block. We can have 3 types of extras video blocks:
+If the "video_type" attribute is "season_extras" or "show_extras" or "movie_extras", then we have a extras video block. We can have 5 types of extras video blocks:
 - video_type="season_extras"  --> This is a tv episode extras, goes in the season extras folder.
 - video_type="show_extras"  -->  This is a tv episode extras, goes in the show extras folder. 
 - video_type="movie_extras"  -->  This is a movie extras, goes in the extras folder.   
 - video_type = "trailer" --> A trailer, goes beside the movie, will always get 'movie-trailer.strm' filename.
+- video_type = "NYI" --> Some feature on the disc that Kodi can not (yet?) play. Please imput it in the xml file, I could later be  supported.
 
 All extras can have the attribute pip="true|flase". Pip="false" if the pip attribute is not specified. Kodi does not yet support pip, but we set this attribute if the videofile contains 2 videostreams. The smallest will be put inside the biggest videostream (height/width).  
 
