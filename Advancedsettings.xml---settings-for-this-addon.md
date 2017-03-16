@@ -10,12 +10,10 @@ I recommend these settings:
           <excludefromscan>
             <regexp>movie-trailer.strm</regexp>
             <regexp>Extras</regexp>
-            <regexp>.BIUfiles</regexp>
             <regexp>BIUfiles</regexp>
           </excludefromscan>
           <excludetvshowsfromscan>
             <regexp>Extras</regexp>
-            <regexp>.BIUfiles</regexp>
             <regexp>BIUfiles</regexp>
           </excludetvshowsfromscan>
         </video>
