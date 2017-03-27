@@ -172,6 +172,8 @@ There is also a dubbed french audio track available (is not shown in this exampl
 
 This movie (original audio in english) has 3 english tracks. The 'normal' subtitles (norm tag), subtitles for the hearing impaired (hear_imp tag), and subtitles for spoken foreign languages (for_lang tag) (disclanguage is english).  
 
+It's possible (but quite rare) that no subtitle track is available for your language. In that case, just leave the subtitlechannel xml element out. 
+
 Commentary tracks with the director/actors/... are not visible here, they belong in the extras section.
 
 ### 'starttime'
