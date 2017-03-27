@@ -53,7 +53,7 @@ A movie with some extras.
       </discdetails>
     </directorydetails>
 
-A movie with losts of extras.
+A movie with losts of extras and several disc (= user) languages.
 
     <?xml version="1.0" encoding="utf-8"?>
     <directorydetails>
