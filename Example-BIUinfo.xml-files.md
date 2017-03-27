@@ -1,4 +1,4 @@
-A simple movie file.
+A simple movie file, shows that the addon should work with hopefully most languages (unicode : "Bølgen").
 
     <?xml version="1.0" encoding="utf-8"?>
     <directorydetails>
