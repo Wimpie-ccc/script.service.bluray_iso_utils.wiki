@@ -4,4 +4,4 @@ Welcome to the script.service.bluray_iso_utils wiki!
 2: Installing  
 3: Settings  
 4: Usage  
-5: Known problems  
+5: [Known problems](https://github.com/Wimpie-ccc/script.service.bluray_iso_utils/wiki/Purpose)  
