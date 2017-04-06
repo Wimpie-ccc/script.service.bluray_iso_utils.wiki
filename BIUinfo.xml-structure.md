@@ -305,3 +305,13 @@ Same as in the movie video block.
 ### 'subtitlechannel'
 Same as in the movie video block.
 
+# Special characters in XML
+
+Please escape (replace) folowing characters (XML specification):
+
+"<" into &lt;    
+">" into &gt;    
+"&" into &amp;    
+""" into &quot;    
+"'" into &apos;    
+
