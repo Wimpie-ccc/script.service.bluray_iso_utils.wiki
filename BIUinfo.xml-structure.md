@@ -1,7 +1,7 @@
 The BIUinfo.xml file is located at "BIUfiles/".
 
 It contains all known info about the bluray disc.
-
+````
 ## Header 
 
     <?xml version="1.0" encoding="utf-8"?>
@@ -309,9 +309,9 @@ Same as in the movie video block.
 
 Please escape (replace) folowing characters (XML specification):
 
-"<" into &lt;    
-">" into &gt;    
-"&" into &amp;    
-""" into &quot;    
-"'" into &apos;    
+    "<" into &lt;    
+    ">" into &gt;    
+    "&" into &amp;    
+    """ into &quot;    
+    "'" into &apos;    
 
